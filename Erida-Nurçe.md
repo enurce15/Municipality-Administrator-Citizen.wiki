@@ -1,5 +1,23 @@
-## 20/03/2018
+## Week 3 - 26/03/2018
 
-1. Guiliano prepared the meeting report
-2. Jorgel provided us with tutorials of Symfony and Android Application
-3. Elvi set an appointment with the client, from the municipality.
+After our weekly meeting on Tuesday, we decided we had to switch to another idea for our project, because of having a similar topic with many other groups in the class. Since we were already divided between the Health Application and the Municipality Administrators Web Application in the first place, we decided to pick the latter as our final topic for this project. Thus, I had to talk with the client I had set up a meeting with for Wednesday for the Health App and apologize for cancelling our meeting as well as inform them that our project had been changed.
+During this week I brainstormed for ideas to add functionality to my initial proposal for the Municipality Administrators Web Application, but decided to wait for feedback from Elvi's and Jorgel's Meeting with the Municipality Representative to have more practical knowledge on what this app should include.
+Jorgel also distributed the Symfony tutorials so I also studied few of them to get to know how to work with Symfony.
+
+
+
+## Week 2 - 19/03/2018
+
+On the second week, having completed our first group meeting, we divided team roles. I was assigned as team captain.
+Having decided to carry on with the Health Application that I suggested, I volunteered to set up a meeting with a possible buyer of the software we had in mind. Meanwhile, in cooperation with the team we discussed what functionalities we could offer in our software and how to tweak it to better fit the customer I had proposed. Since the buyer managed a Medicinal Lab instead of a Hospital, I thought we should include some more specific services for the analysis they offer. I set up a meeting with the customer and did some research on the field to know what we could offer and have an idea of what the customer could ask from us.
+
+
+## Week 1 - 12/03/2018
+
+During this first week, I tried to come up with ideas for our future software, which we could discuss in our first meeting. I had the following ideas:
+# Municipality administrator Web Application
+* This web application aims to facilitate services offered by the municipality. Every building administrator will manage the citizens inhabiting the building he manages, with the option to add and remove families. The app facilitates services related to reconstruction permits, parking permits, tax payments, etc.
+# Telekom Albania User Administration Software
+* A software that manages user information for GSM, E, 3G, LTE coverage, instead of the specific apps they use for each at the moment. The app is also used for call barring, data barring and other services performed by the Public Land Mobile Network Company.
+# Health Application:
+* A mobile app that saves patient details, including health diagnosis and prescriptions. It offers different services for the patient and doctors. A doctor can set the next appointment for his patients, can give them a prescription and assign the pills they need to take and timings. A patient will regularly get notifications when he needs to take a pill, or be alerted when his doctor sets an appointment. He can also request an appointment with a doctor, see his health history, or request an ambulance in case of an emergency.
