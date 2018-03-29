@@ -1,9 +1,15 @@
+----29.03.2018---- WEEK 3
+
+Today on March 29th, 2018, together with the rest of the group we had a lengthy meeting with a representative from the Tirana Municipality. We discussed in detail the general functionalities that our Project would need to include, in order for it to be beneficial and in working order for the users. We got to know the real needs that we need to address, and we started discussing on how we would solve problems that immediately arose from an Engineering Software point of view. While we addressed some of these problems, we will have to meet and discuss again to give a solution to these problems, after also fully reading and analyzing the law concerning the governance of shared buildings and spaces and singling out the user requirements etc.
+
+
 ----23.03.2018---- WEEK 2
 
 Today on March 23rd, 2018, I had the first meeting with the client, representative of the Municipality.
 We had a short discussion with the client, about the ideas that we had previously discussed with the group, including the functionalities that our platform would offer to the users.
 Without going into specifics, the client also mentioned some of the basic requirements that we would have to offer in order for the platform to be of benefit to the users, such as having a database of families that the building administrator can access, a database to keep track of monthly payments regarding services for shared spaces in the building, and having the option for the administrator to electronically submit documents regarding matters that require the permission from the Municipality's relevant office. 
 We concluded that we would meet again sometime during the next week, in a meeting that would be scheduled in a later time because of the client's busy agenda. In this future meeting, we will discuss specifics, and ask questions from both parties that might come up during the design process. 
+
 
 ----13.03.2018---- WEEK 1
 
