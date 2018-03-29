@@ -1,3 +1,12 @@
+# Week 4 - 02/04/2018
+
+This week I read the legal basis, Ligj nr. 10 112, date 09.04.2009, "Per administrimin e bashkepronesise ne ndertesat e banimit", to get a better understanding of what duties the law assigns to building administrators.
+After reaching out to the Director of Building Administrators in the Municipality (Drejtori i Administratoreve te Pallateve, Bashkia Tirane) I set up a meeting with the project coordinator. Together with the group, we met and discussed with her our initial idea and she gave us some valuable suggestions to add into the project such as:
+*The option for citizens to file complaints through this web application
+*The option for administrators to get certified through this web application
+In our group meeting that followed, I drew some sketches of what the web application would look like and how it would function. 
+
+
 # Week 3 - 26/03/2018
 
 After our weekly meeting on Tuesday, we decided we had to switch to another idea for our project, because of having a similar topic with many other groups in the class. Since we were already divided between the Health Application and the Municipality Administrators Web Application in the first place, we decided to pick the latter as our final topic for this project. Thus, I had to talk with the client I had set up a meeting with for Wednesday for the Health App and apologize for cancelling our meeting as well as inform them that our project had been changed.
