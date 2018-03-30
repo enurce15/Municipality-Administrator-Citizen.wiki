@@ -1,3 +1,8 @@
+## Week 4
+* As mentioned in the meeting report, I was part of the meeting with our client representative. During this meeting, the coordinator suggested some points about organizing the project and also adding the option of citizen complaints.
+* Another meeting was held among our team, where I gave some ideas about the cooperation between the municipality user, administrator and citizen from the visual perspective of the software.
+* I am in charge of writing a part of the first draft document which includes the user requirements. This draft will be finished on Sunday.
+
 ## Week 3
 
 * As I was assigned the researcher of the group, I provided the group with tutorials regarding Android Programming and Symfony Tutorials. I also gathered jurisdictional information about administration  of group living and building management ( Ligji nr. 10 112, date 9.4.2009 Per administrimin e bashkepronesise ne ndertesat e banimit 
