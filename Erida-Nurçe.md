@@ -1,3 +1,10 @@
+# Week 5 - 09/04/2018
+
+This week, Jorgel and I dealt with the database needed for the software. We decided to include tables in our schema, one for each of the following: Administrator, User (citizen), Municipality Representative, Tariff, Requests (Kerkesa), Complaints (Ankesa). For each table we also decided on the attributes needed to give the software full functionality, and also designed the ER schema. The document can be found in the Sketches folder.
+Giuliano designed some sketches for the outlook of the web applications which can also be found in the Sketches folder.
+The whole team, me included, also watched Symfoni tutorials.
+
+
 # Week 4 - 02/04/2018
 
 This week I read the legal basis, Ligj nr. 10 112, date 09.04.2009, "Per administrimin e bashkepronesise ne ndertesat e banimit", to get a better understanding of what duties the law assigns to building administrators.
@@ -6,7 +13,8 @@ After reaching out to the Director of Building Administrators in the Municipalit
 * The option for citizens to file complaints through this web application
 * The option for administrators to get certified through this web application
 
-In our group meeting that followed, I drew some sketches of what the web application would look like and how it would function. 
+In our group meeting that followed, I drew some sketches of what the web application would look like and how it would function.
+Later on in the week, I completed the legal requirements and the functional requirements part of our requirements engineering documentation.
 
 
 # Week 3 - 26/03/2018
