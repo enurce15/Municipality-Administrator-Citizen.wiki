@@ -1,3 +1,7 @@
+## Week 5
+* During this week, among the Symfony tutorials, I also contributed to the group by giving ideas in construction of the database and the relationship between the entities mentioned. Also as mentioned before along with Giuliano, I gave some ideas about the visual part of each level of users.
+
+
 ## Week 4
 
 * As mentioned in the meeting report, I was part of the meeting with our client representative. During this meeting, the coordinator suggested some points about organizing the project and also adding the option of citizen complaints.
