@@ -1,3 +1,8 @@
+WEEK 4
+
+On this weekend I kept watching some tutorials for C# and .NET. I started experimenting with functions and building programs, to get to know how this language works best. I implemented some programs that I had already written in Java
+
+
 **----02.04.2018---- WEEK 3**
 
 This weekend, I started working on some tutorials for C#, since this will most likely be our language of choice to implement this software. I noticed that it looks and works a lot like Java, however I should get used to the different functions there are. There are functions with the same outputs as in Java, but these functions mostly have different names, and I will have to learn them to become fluent in C#. I will continue with tutorials this week, and later move on to the .NET implementation. I also worked on writing the first draft of the Product Service Description.
