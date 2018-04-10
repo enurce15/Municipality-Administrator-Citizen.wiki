@@ -1,4 +1,4 @@
-WEEK 4
+**----WEEK 4----**
 
 On this weekend I kept watching some tutorials for C# and .NET. I started experimenting with functions and building programs, to get to know how this language works best. I implemented some programs that I had already written in Java
 
