@@ -1,6 +1,6 @@
-**----WEEK 4----**
+**----09.04.2018---- WEEK 4**
 
-On this weekend I kept watching some tutorials for C# and .NET. I started experimenting with functions and building programs, to get to know how this language works best. I implemented some programs that I had already written in Java
+On this weekend I kept watching some tutorials for C# and .NET. I started experimenting with functions and building programs, to get to know how this language works best. I implemented some programs that I had already written in Java, to get an idea of how C# differs and to get familiar with the similarities and differences.
 
 
 **----02.04.2018---- WEEK 3**
