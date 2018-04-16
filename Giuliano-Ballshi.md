@@ -1,3 +1,6 @@
+### WEEK 6
+This week after assigning the tasks , i started on writing the user scenarios as requested by using scecific examples .Also we as a group gave a final thought on the sketches.
+
 ### WEEK 5 
 This week i started working with design sketches for the web application.We as a group wanted to have a general idea of how our design will look.Also, these design sketches are needed in order to have sort of a guidance when working with features that will be added in the app.
 I also started working with some new tutorials regarding symphony app in php. 
