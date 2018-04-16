@@ -1,3 +1,7 @@
+# Week 6 - 16/04/2018
+
+On the sixth week the group was in charge of completing the Use Cases, Use case diagrams and User Scenarios. Jorgel was responsible for completing the use cases and use cases diagrams, while Elvi and Giuliano were responsible for writing the user scenarios. According to the professor's request, I revised the Requirements Specifications document we submitted two weeks ago and restructured it as well as added in some new information, along with correcting any mistakes we might have had before.
+
 # Week 5 - 09/04/2018
 
 This week, Jorgel and I dealt with the database needed for the software. We decided to include tables in our schema, one for each of the following: Administrator, User (citizen), Municipality Representative, Tariff, Requests (Kerkesa), Complaints (Ankesa). For each table we also decided on the attributes needed to give the software full functionality, and also designed the ER schema. The document can be found in the Sketches folder.
