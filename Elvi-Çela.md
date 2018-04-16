@@ -1,3 +1,7 @@
+**----16.04.2018---- WEEK 5**
+
+This weekend, after dividing the work in our last group meeting, as agreed upon, I wrote the user scenarios part of our software documentation. They might be subject to change as more meetings are held with our client representatives, and their requirements might change. 
+
 **----09.04.2018---- WEEK 4**
 
 On this weekend I kept watching some tutorials for C# and .NET. I started experimenting with functions and building programs, to get to know how this language works best. I implemented some programs that I had already written in Java, to get an idea of how C# differs and to get familiar with the similarities and differences.
