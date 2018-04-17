@@ -1,3 +1,6 @@
+## Week 6
+* This week, I was in charge of preparing parts of the chapter 4 of the software Requirement Documents. This part consisted of Use Cases and Use Cases Diagrams.
+
 ## Week 5
 * During this week, among the Symfony tutorials, I also contributed to the group by giving ideas in construction of the database and the relationship between the entities mentioned. Also as mentioned before along with Giuliano, I gave some ideas about the visual part of each level of users.
 
