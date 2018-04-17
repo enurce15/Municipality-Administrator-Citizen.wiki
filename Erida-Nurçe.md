@@ -1,6 +1,10 @@
 # Week 6 - 16/04/2018
 
-On the sixth week the group was in charge of completing the Use Cases, Use case diagrams and User Scenarios. Jorgel was responsible for completing the use cases and use cases diagrams, while Elvi and Giuliano were responsible for writing the user scenarios. According to the professor's request, I revised the Requirements Specifications document we submitted two weeks ago and restructured it as well as added in some new information, along with correcting any mistakes we might have had before.
+On the sixth week the group was in charge of completing the Use Cases, Use case diagrams and User Scenarios. 
+
+Jorgel was responsible for completing the use cases and use cases diagrams, while Elvi and Giuliano were responsible for writing the user scenarios. 
+
+According to the professor's request, I revised the Requirements Specifications document we submitted two weeks ago and restructured it as well as added in some new information, along with correcting any mistakes we might have had before. I added in the newly written part of the documentation, while handling any incorrect statements. I also helped jorgel with some of the use cases.
 
 # Week 5 - 09/04/2018
 
