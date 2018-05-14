@@ -1,5 +1,5 @@
 ## Week 10
-* This week, I redid all of the Use Cases Diagrams to provide ground for other diagrams the team is doing. I finished the ERD diagram. I also was given the task of starting coding for the project. The first things I will develop during the weekend will be the view part of system for each user level.
+* This week, I redid all of the Use Cases Diagrams to provide ground for other diagrams the team is doing. I finished the ER Diagram. I also was given the task of starting coding for the project. The first things I will develop during the weekend will be the view part of system for each user level.
 
 ## Week 6
 * This week, I was in charge of preparing parts of the chapter 4 of the software Requirement Documents. This part consisted of Use Cases and Use Cases Diagrams.
