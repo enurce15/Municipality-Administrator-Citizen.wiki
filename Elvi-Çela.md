@@ -1,3 +1,7 @@
+**----15.05.2018---- WEEK 9**
+
+This week, I worked on the Sequence Diagrams and the Data Flow Diagrams. Also these past time I didn't update my Wiki, because all I did was watch tutorials of Symfony, the platform that we are going to use when the coding part of the project begins, and before that there were the midterms and a holiday. 
+
 **----16.04.2018---- WEEK 5**
 
 This weekend, after dividing the work in our last group meeting, as agreed upon, I wrote the user scenarios part of our software documentation. They might be subject to change as more meetings are held with our client representatives, and their requirements might change. 
