@@ -4,7 +4,7 @@ This week the team was in charge of designing the different diagrams for the ABQ
 
 I designed the activity and class diagrams. In collaboration with Jorgel, we designed the state diagrams.
 Jorgel redesigned the use case diagrams and ER diagram.
-Giuliano was in chanrge of the Collaboration Diagrams. Elvi was in charge of the sequence diagrams.
+Giuliano was in charge of the Collaboration Diagrams. Elvi was in charge of the sequence diagrams.
 Giuliano and Elvi worked together to design the DFD diagrams.
 
 
