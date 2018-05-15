@@ -1,3 +1,13 @@
+# Week 10 -14/05/2018
+
+This week the team was in charge of designing the different diagrams for the ABQ platform.
+
+I designed the activity and class diagrams. In collaboration with Jorgel, we designed the state diagrams.
+Jorgel redesigned the use case diagrams and ER diagram.
+Giuliano was in chanrge of the Collaboration Diagrams. Elvi was in charge of the sequence diagrams.
+Giuliano and Elvi worked together to design the DFD diagrams.
+
+
 # Week 6 - 16/04/2018
 
 On the sixth week the group was in charge of completing the Use Cases, Use case diagrams and User Scenarios. 
