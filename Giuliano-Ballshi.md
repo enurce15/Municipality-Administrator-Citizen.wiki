@@ -1,3 +1,9 @@
+### WEEK 9
+This week i had the task to work on the collaboration diagram.I also took part in the design of data flow diagram.After finishing the collaboration diagram, i immediately started working on the next week task of doing the user interface of the web app which we decided to do on photoshop.
+
+
+
+
 ### WEEK 6
 This week after assigning the tasks , i started on writing the user scenarios as requested by using scecific examples .Also we as a group gave a final thought on the sketches.
 
