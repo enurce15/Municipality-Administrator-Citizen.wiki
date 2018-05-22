@@ -1,3 +1,6 @@
+### WEEK 10
+This week we participated in a StartUp event called StartUP Live Tirana.During the whole weekend i did all views using photoshop and we as a team took our project in a whole new level.During the whole time we presented our idea we took very positive feedback from the the jury and companies like EasyPay, Gjirafa, Ikub etc. 
+
 ### WEEK 9
 This week i had the task to work on the collaboration diagram.I also took part in the design of data flow diagram.After finishing the collaboration diagram, i immediately started working on the next week task of doing the user interface of the web app which we decided to do on photoshop.
 
