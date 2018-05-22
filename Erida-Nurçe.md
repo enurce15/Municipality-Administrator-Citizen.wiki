@@ -1,4 +1,8 @@
-# Week 10 -14/05/2018
+# Week 11 - 21/05/2018
+
+This week we presented our project in StartUp Live Tirana. We finished designing the user interface, which Giuliano designed using Photoshop and has uploaded in Views Folder. Jorgel and I created a presentation for the project as well as a business plan on how we plan to generate revenue when this project is deployed. We did some Customer Exploration, studied our Solution in detail, and completed our Business Model. You can find the following in the Detailed Analysis Folder. The whole team worked on redesigning the diagrams according to the Professor's tips.
+
+# Week 10 - 14/05/2018
 
 This week the team was in charge of designing the different diagrams for the ABQ platform.
 
