@@ -1,3 +1,7 @@
+### WEEK 11
+This week our entire team had to redo some of the diagrams from last week.I had to remake collaboration diagram and deliver meeting report.
+
+
 ### WEEK 10
 This week we participated in a StartUp event called StartUP Live Tirana.During the whole weekend i did all views using photoshop and we as a team took our project in a whole new level.During the whole time we presented our idea we took very positive feedback from the the jury and companies like EasyPay, Gjirafa, Ikub etc. 
 
