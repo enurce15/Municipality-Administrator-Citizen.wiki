@@ -1,3 +1,7 @@
+**----29.05.2018---- WEEK 11**
+
+This week I worked on updating the diagrams we presented last week, with what the professor had to say about them. We are closely working together with the group so the diagrams are inline with each other, and correct. 
+
 **----15.05.2018---- WEEK 9**
 
 This week, I worked on the Sequence Diagrams and the Data Flow Diagrams. Also these past time I didn't update my Wiki, because all I did was watch tutorials of Symfony, the platform that we are going to use when the coding part of the project begins, and before that there were the midterms and a holiday. 
