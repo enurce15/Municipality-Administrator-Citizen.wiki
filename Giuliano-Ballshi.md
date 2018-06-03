@@ -1,3 +1,7 @@
+### WEEK 12
+This week i had to remake again some of the state diagram and make some final preparations for the project such as document printing, final meeting report etc.
+
+
 ### WEEK 11
 This week our entire team had to redo some of the diagrams from last week.I had to remake collaboration diagram and deliver meeting report.
 
