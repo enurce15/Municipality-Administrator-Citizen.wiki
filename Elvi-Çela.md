@@ -1,3 +1,7 @@
+**----04.06.2018---- WEEK 12**
+This week I worked on finalizing the diagrams that would end up in the software documentation. Also, I worked on the documentation itself. Furthermore, I did extensive testing of the page to see if there were any bugs.
+
+
 **----29.05.2018---- WEEK 11**
 
 This week I worked on updating the diagrams we presented last week, with what the professor had to say about them. We are closely working together with the group so the diagrams are inline with each other, and correct. 
