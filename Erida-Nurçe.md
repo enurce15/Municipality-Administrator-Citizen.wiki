@@ -1,3 +1,8 @@
+# Week 13 - 04/06/2017
+
+For the final week, the team members were engaged in finishing up all the required workload, so that we could deliver a final document representing the work we have done this far. I divided the State diagram redesigning to Elvi and Giulio so that I could focus on finishing the coding of our software. They had to divide the State Diagrams I had drawn for each actor into state diagrams according to my Activity Diagrams. Jorgel and I revised all diagrams. Jorgel designed the Deployment Diagram, I designed the Component diagram.
+
+
 # Week 12 - 28/05/2017
 
 This week we redesigned the diagrams and continued coding. I worked on the Activity diagrams, State diagrams and class diagrams. I added new Activity diagrams for the payments, and added a payments class in the class diagram. The other team members worked on the diagrams they previously designed. Me and Jorgel decided to focus on coding and let Giulio and Elvi redesign the diagrams.
