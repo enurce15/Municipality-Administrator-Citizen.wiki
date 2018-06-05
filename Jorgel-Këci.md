@@ -1,3 +1,7 @@
+## Week 13
+*This week, we wrapped up the document and presented our project. This final week was all about reformatting and fixing bugs of our web application. I also added the Gantt Chart and the Deployment Diagram. Of course, we will still developing more functionalities and taking our idea to a next level.
+
+
 ## Week 12
 * This week, I added some new use cases from what Elvi added as part of scenarios along with Object Diagrams and State Diagrams.  I also created the relational database and will continue to code the backend communication of the software.
 
